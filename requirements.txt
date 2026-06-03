@@ -1,0 +1,17 @@
+# EM自动化脚本依赖库
+# 安装命令: pip install -r requirements.txt
+
+# 浏览器自动化（核心）
+playwright>=1.40.0
+
+# 数据处理
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# 定时任务调度
+schedule>=1.2.0
+
+# GUI自动化（KPM智能卡弹窗关闭、截图等）
+pyautogui>=0.9.54
+PyGetWindow>=0.0.9
+Pillow>=10.0.0

@@ -1,0 +1,12 @@
+[2026-05-21 10:31:58] [功能一] 执行失败
+报错原因: Page.goto: net::ERR_SSL_CLIENT_AUTH_SIGNATURE_FAILED at https://kpmweb.vw.vwg/kpmweb/problemModular.xhtml?id=10884894
+Call log:
+  - navigating to "https://kpmweb.vw.vwg/kpmweb/problemModular.xhtml?id=10884894", waiting until "load"
+
+--------------------------------------------------
+[2026-05-21 10:35:31] [功能一] 执行失败
+报错原因: Page.goto: Target page, context or browser has been closed
+--------------------------------------------------
+[2026-05-21 10:38:45] [功能一] 执行失败
+报错原因: Page.wait_for_timeout: Target page, context or browser has been closed
+--------------------------------------------------
